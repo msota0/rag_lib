@@ -1,0 +1,62 @@
+[
+  {
+    "id": "Q1",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q2",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q3",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q4",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q5",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q6",
+    "verdict": "\u26a0 no_citations"
+  },
+  {
+    "id": "Q7",
+    "verdict": "\u26a0 no_citations"
+  },
+  {
+    "id": "Q8",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q9",
+    "verdict": "\u26a0 no_citations"
+  },
+  {
+    "id": "Q10",
+    "verdict": "\u26a0 no_citations"
+  },
+  {
+    "id": "Q11",
+    "verdict": "\u26a0 no_citations"
+  },
+  {
+    "id": "Q12",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q13",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q14",
+    "verdict": "\u274c possible_hallucination"
+  },
+  {
+    "id": "Q15",
+    "verdict": "\u26a0 no_citations"
+  }
+]

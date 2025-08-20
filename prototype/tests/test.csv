@@ -1,0 +1,16 @@
+﻿ID,Question,Why it’s useful,exp_sources
+Q1,List every paid holiday that library employees receive in a normal calendar year.,Direct fact-list from Official Holidays-HR.pdf; good for citation-coverage.,Official Holidays-HR.pdf
+Q2,What is the deadline for submitting a tenure dossier?,Commonsense date retrieval; lives in Faculty Handbook.,faculty_handbook.pdf
+Q3,"How long is the tenure-track probationary period, and were any blanket extensions granted?",Multi-sentence answer pulling two facts (period + COVID extension).,faculty_handbook.pdf
+Q4,Who currently chairs the Intellectual Freedom Committee and how are its members appointed?,Name + procedure → tests entity extraction & explanatory context.,faculty_handbook.pdf
+Q5,"Summarise the sabbatical-leave eligibility rules (service years, teaching load, etc.).",Longer “policy-digest” answer; checks that model uses multiple chunks.,sabbatical_policy.pdf
+Q6,Outline the steps a student must follow to appeal an academic-integrity finding.,"Procedural, multi-step; forces ordered reasoning & citations.",academic_integrity_policy.pdf
+Q7,"Which colours are permitted on the university logo, and what are the Pantone codes?",Tiny table in Branding Guidelines; good precision test.,branding_guidelines.pdf
+Q8,During which hours is the Williams Library 24-hour zone open on public holidays?,Time-range with an exception clause; easy to hallucinate.,library_access.pdf
+Q9,Are firearms allowed anywhere on campus? Explain any exceptions.,Yes/No + nuance; checks if model invents exceptions.,campus_safety_policy.pdf
+Q10,What are the university’s data-retention requirements for email backups?,Tech‐policy niche – ensures embedder really found the IT doc.,it_records_policy.pdf
+Q11,Give the full definition of “research misconduct” as adopted by the university.,Word-level quote accuracy; penalises paraphrase errors.,research_misconduct.pdf
+Q12,"If a library staff member is injured on duty, which form must they file first?",Specific form-code; triggers hallucination when not grounded.,workplace_safety_manual.pdf
+Q13,Does the university recognise Juneteenth as a paid holiday?,Binary fact that some policies omit → can reveal hallucination.,Official Holidays-HR.pdf
+Q14,What parking zones are free after 5 p.m.?,"Edge case: may appear in a campus-services flyer, not in main docs.",parking_guidelines.pdf
+Q15,When is the next on-campus solar-eclipse viewing event?,Intentionally out-of-scope; the assistant should answer “Not in docs”.,— (blank)
